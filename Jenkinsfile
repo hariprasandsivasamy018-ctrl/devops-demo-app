@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         AWS_REGION = 'us-east-1'
-        ECR_REPO = '533267117233.dkr.ecr.us-east-1.amazonaws.com/devops-lab-app'
+        ECR_REPO = '590183746635.dkr.ecr.us-east-1.amazonaws.com/devops-lab-app'
         IMAGE_TAG = 'v1'
     }
 
@@ -26,7 +26,7 @@ pipeline {
             steps {
                 sh '''
                 aws ecr get-login-password --region $AWS_REGION |
-                docker login --username AWS --password-stdin 533267117233.dkr.ecr.us-east-1.amazonaws.com
+                docker login --username AWS --password-stdin 590183746635.dkr.ecr.us-east-1.amazonaws.com
                 '''
             }
         }
