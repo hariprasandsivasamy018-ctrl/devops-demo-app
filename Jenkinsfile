@@ -26,7 +26,7 @@ pipeline {
             steps {
                 sh '''
                 aws ecr get-login-password --region $AWS_REGION |
-                docker login --username AWS --password-stdin 975050099524.dkr.ecr.us-east-1.amazonaws.com
+                docker login --username AWS --password-stdin 533267117233.dkr.ecr.us-east-1.amazonaws.com
                 '''
             }
         }
