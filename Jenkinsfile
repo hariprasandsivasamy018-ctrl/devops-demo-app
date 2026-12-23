@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         AWS_REGION = 'us-east-1'
-        ECR_REPO = '975050099524.dkr.ecr.us-east-1.amazonaws.com/devops-demo-app'
+        ECR_REPO = '533267117233.dkr.ecr.us-east-1.amazonaws.com/devops-demo-app'
         IMAGE_TAG = 'v1'
     }
 
